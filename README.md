@@ -14,7 +14,9 @@ Release files are provided as IPS patches only. **No ROM is included.**
 
 Have you ever obtained one of your favorite Copy Abilities, only to lose it moments later after taking damage?
 
-In the original Kirby's Adventure, taking damage normally causes Kirby to lose his Copy Ability. This hack introduces a probability-based system that allows Kirby to retain his abilities more often.
+In the original Kirby's Adventure, taking damage normally causes Kirby to lose his Copy Ability. And while there are other romhacks out there that take away dropped abilities, I find that removes some of the gameplay loop that makes Kirby unique.
+
+This hack introduces a probability-based system that allows Kirby to retain his abilities more often, without getting rid of the mechanic entirely.
 
 The hack comes in six different editions, allowing you to choose the experience that best suits your playstyle.
 
@@ -34,13 +36,13 @@ When Kirby has three or fewer health points remaining, the selected edition's pe
 | 2 HP | 50% | 25% |
 | 1 HP | 50% | 25% |
 
-Each percentage edition comes in two variations.
+Each percentage edition comes in two variations. I believe that the 50%/25% ratio is the most fair, without being too easy.
 
 ### Protected Abilities
 
 Crash, Mike and Light are protected from damage-related ability loss.
 
-UFO receives special protection. It stays with Kirby at 2–5 HP. Any surviving hit that leaves Kirby at 1 HP, including a hit from 2 to 1, produces a recoverable UFO star under the game's normal star allocation rules.
+UFO receives special protection. Why? Because nothing is as disappointing as finding an ability as rare and as cool as UFO, only to get hurt and lose it right away! This hack makes sure UFO stays with Kirby at 2–5 HP. Any surviving hit that leaves Kirby at 1 HP, including a hit from 2 to 1, produces a recoverable UFO star under the game's normal star allocation rules.
 
 ### All Abilities
 
@@ -50,13 +52,13 @@ Both flat variations use the ordinary damage-loss percentages for Sleep. Waking 
 
 ## Ability Hierarchy Editions
 
-The Hierarchy editions introduce a more dynamic system based on how common or rare a Copy Ability is.
+The Hierarchy editions is what I'm most excited about with this hack! It introduces a more dynamic system based on how common or rare a Copy Ability is.
 
 Abilities that are harder to obtain receive greater protection, rewarding players for finding and keeping them.
 
 Two Hierarchy editions are available:
 
-- **Hierarchy 50/25:** Common abilities have a 50% chance of being lost, while Rare abilities have a 25% chance.
+- **Hierarchy 50/25:** Common abilities have a 50% chance of being lost, while Rare abilities have a 25% chance. (My personal choice!)
 - **Hierarchy 25/10:** Common abilities have a 25% chance of being lost, while Rare abilities have a 10% chance.
 
 These probabilities take effect when Kirby has three or fewer health points remaining after taking damage.
@@ -148,7 +150,13 @@ The listed probabilities are nominal. The game's random number generator gives a
 
 Star Drop Percentage by **JCvgluvr**. Thanks to HAL Laboratory and Nintendo for Kirby's Adventure, Kefka and windwaker101 for their game data notes, the Mesen team for the emulator and the [WiKirby](https://wikirby.com/wiki/Kirby%27s_Adventure) contributors for the stage and ability references.
 
-## Disclaimer
+## Disclaimers
+
+Generative AI was used extensively throughout development, including reverse engineering, patch development, documentation, and bonus artwork. All gameplay decisions and final testing were directed and approved by JCVGLUVR.
+
+I AM NOT A HACKER/PROGRAMMER, NOR DO I CLAIM TO BE!
+
+If that doesn't bother you, then enjoy!
 
 This is an unofficial, non-commercial fan modification.
 
