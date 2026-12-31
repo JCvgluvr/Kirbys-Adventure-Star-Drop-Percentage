@@ -24,7 +24,7 @@ Release files are provided as IPS patches only. **No ROM is included.**
 
 Have you ever obtained one of your favorite Copy Abilities, only to lose it moments later after taking damage?
 
-In the original Kirby's Adventure, taking damage normally causes Kirby to lose his Copy Ability. And while there are other romhacks out there that take away dropped abilities, I find that removes some of the gameplay loop that makes Kirby unique.
+In the original Kirby's Adventure, taking damage normally causes Kirby to lose his Copy Ability. And while there are other romhacks out there that take away dropped abilities entirely, I find that removes some of the gameplay loop that makes Kirby unique.
 
 This hack introduces a probability-based system that allows Kirby to retain his abilities more often, without getting rid of the mechanic entirely.
 
