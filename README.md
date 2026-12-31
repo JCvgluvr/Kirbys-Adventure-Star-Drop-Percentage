@@ -10,6 +10,16 @@ A ROM hack for Kirby's Adventure (NES) designed to make Copy Abilities less frus
 
 Release files are provided as IPS patches only. **No ROM is included.**
 
+## Screenshots
+
+| Sword vs. Meta Knight | Wheel in Orange Ocean |
+|---|---|
+| [![Sword vs. Meta Knight](screenshots/full-size/sword-vs-meta-knight.png)](screenshots/full-size/sword-vs-meta-knight.png) | [![Wheel in Orange Ocean](screenshots/full-size/wheel-orange-ocean.png)](screenshots/full-size/wheel-orange-ocean.png) |
+| **UFO in flight** | **Beam retained after damage** |
+| [![UFO in flight](screenshots/full-size/ufo.png)](screenshots/full-size/ufo.png) | [![Beam retained after damage](screenshots/full-size/beam-retained-after-damage.png)](screenshots/full-size/beam-retained-after-damage.png) |
+
+[Full-size PNGs (512×480)](screenshots/full-size/) · [Native NES PNGs (256×240)](screenshots/romhacking-net/)
+
 ## About the Hack
 
 Have you ever obtained one of your favorite Copy Abilities, only to lose it moments later after taking damage?
